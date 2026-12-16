@@ -20,12 +20,16 @@ export default function ProjectCard({ quest }: { quest: Quest }) {
 
   return (
     <article className="bg-white dark:bg-zinc-900 border-[6px] border-white dark:border-zinc-800 shadow-[10px_10px_0_0_#ffc8dd] dark:shadow-[10px_10px_0_0_#4a3a40] rounded-4xl overflow-hidden group hover:-translate-y-3 transition-all duration-300 flex flex-col h-full">
-      <div className="h-44 overflow-hidden relative border-b-[6px] border-white dark:border-zinc-800">
+      <div className="h-44 overflow-hidden relative bg-pink-50 dark:bg-zinc-800 border-b-[6px] border-white dark:border-zinc-800">
         <Image
           src={quest.image}
           alt={`${quest.title} — ${quest.category} project preview`}
           fill
-          sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw"
+          loading="lazy"
+          decoding="async"
+          placeholder="blur"
+          quality={80}
+          sizes="(max-width: 767px) calc(100vw - 32px), (max-width: 1023px) calc(50vw - 48px), 395px"
           className="object-cover group-hover:scale-110 transition-transform duration-700 brightness-95 group-hover:brightness-100 dark:opacity-80 dark:group-hover:opacity-100"
         />
 

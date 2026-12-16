@@ -1,6 +1,6 @@
 import Image from "next/image";
 import { Heart, Zap, Coffee, type LucideIcon } from "lucide-react";
-import myAvatar from "@/assets/avatar.png";
+import myAvatar from "@/assets/avatar.webp";
 
 /** Character profile section presenting bio, avatar, and personal traits. */
 export default function About() {
@@ -31,8 +31,12 @@ export default function About() {
                 <Image
                   src={myAvatar}
                   alt="Nazmin Babu Baker pixel-art developer avatar"
-                  priority
-                  sizes="256px"
+                  width={256}
+                  height={256}
+                  preload
+                  fetchPriority="high"
+                  placeholder="blur"
+                  quality={85}
                   className="w-full h-full object-cover transition-transform duration-300 group-hover:scale-110"
                 />
               </div>

@@ -1,9 +1,9 @@
 import type { StaticImageData } from "next/image";
-import explainerImg from "@/assets/context.png";
-import ritImg from "@/assets/Rit.png";
-import serviceImg from "@/assets/service.png";
-import mentoraImg from "@/assets/mentora.png";
-import accImg from "@/assets/acc.png";
+import explainerImg from "@/assets/context.webp";
+import ritImg from "@/assets/Rit.webp";
+import serviceImg from "@/assets/service.webp";
+import mentoraImg from "@/assets/mentora.webp";
+import accImg from "@/assets/acc.webp";
 
 export interface Quest {
   id: number;
